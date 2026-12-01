@@ -38,8 +38,7 @@ export const profile = {
   email: "antoniojose040408@gmail.com",
   linkedin:
     "https://www.linkedin.com/in/ant%C3%B4nio-jos%C3%A9-ramos-cunha-748ab63a8",
-  // TODO: troque pelo link do seu perfil no GitHub.
-  github: "https://github.com/",
+  github: "https://github.com/antoniojramos-dev",
   headline:
     "Desenho interfaces claras e construo a experiência por trás delas — do wireframe ao componente em React.",
   intro:
