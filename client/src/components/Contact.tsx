@@ -1,5 +1,13 @@
 import { useEffect, useState } from "react";
-import { ArrowUp, ArrowUpRight, Check, Copy, Github, Linkedin, Mail } from "lucide-react";
+import {
+  ArrowUp,
+  ArrowUpRight,
+  Check,
+  Copy,
+  Github,
+  Linkedin,
+  Mail,
+} from "lucide-react";
 import { profile } from "@/data/content";
 import Reveal from "./Reveal";
 
@@ -48,7 +56,7 @@ export default function Contact() {
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-7">
             <div className="flex items-center gap-3">
-              <span className="font-mono text-xs panel-accent">06</span>
+              <span className="font-mono text-xs panel-accent">05</span>
               <span aria-hidden="true" className="h-px w-10 bg-paper/25" />
               <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-paper/60">
                 Vamos conversar
@@ -64,9 +72,9 @@ export default function Contact() {
             </h2>
 
             <p className="mt-6 max-w-xl text-[1.02rem] leading-relaxed text-paper/70">
-              Estou em busca de uma oportunidade de estágio em desenvolvimento front-end, UI/UX ou
-              áreas correlatas. Se você tem um projeto, uma vaga ou uma conversa para propor, meu
-              e-mail está aberto.
+              Estou em busca de uma oportunidade de estágio em desenvolvimento
+              front-end, UI/UX ou áreas correlatas. Se você tem um projeto, uma
+              vaga ou uma conversa para propor, meu e-mail está aberto.
             </p>
 
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
@@ -91,7 +99,10 @@ export default function Contact() {
               >
                 <span className="inline-flex items-center gap-2">
                   {copied ? (
-                    <Check className="h-4 w-4 panel-accent" aria-hidden="true" />
+                    <Check
+                      className="h-4 w-4 panel-accent"
+                      aria-hidden="true"
+                    />
                   ) : (
                     <Copy className="h-4 w-4" aria-hidden="true" />
                   )}
@@ -102,7 +113,9 @@ export default function Contact() {
             </div>
 
             <p aria-live="polite" className="sr-only">
-              {copied ? `Endereço ${profile.email} copiado para a área de transferência.` : ""}
+              {copied
+                ? `Endereço ${profile.email} copiado para a área de transferência.`
+                : ""}
             </p>
           </Reveal>
 
@@ -116,9 +129,14 @@ export default function Contact() {
                   <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-paper/50">
                     E-mail
                   </span>
-                  <p className="mt-1.5 break-all text-sm text-paper">{profile.email}</p>
+                  <p className="mt-1.5 break-all text-sm text-paper">
+                    {profile.email}
+                  </p>
                 </div>
-                <ArrowUpRight className="h-4 w-4 shrink-0 panel-accent" aria-hidden="true" />
+                <ArrowUpRight
+                  className="h-4 w-4 shrink-0 panel-accent"
+                  aria-hidden="true"
+                />
               </a>
 
               <a
@@ -131,9 +149,14 @@ export default function Contact() {
                   <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-paper/50">
                     LinkedIn
                   </span>
-                  <p className="mt-1.5 text-sm text-paper">/antônio-josé-ramos-cunha</p>
+                  <p className="mt-1.5 text-sm text-paper">
+                    /antônio-josé-ramos-cunha
+                  </p>
                 </div>
-                <Linkedin className="h-4 w-4 shrink-0 panel-accent" aria-hidden="true" />
+                <Linkedin
+                  className="h-4 w-4 shrink-0 panel-accent"
+                  aria-hidden="true"
+                />
               </a>
 
               <div className="p-5">
@@ -142,7 +165,10 @@ export default function Contact() {
                 </span>
                 <p className="mt-1.5 text-sm text-paper">{profile.location}</p>
                 <p className="mt-3 inline-flex items-center gap-2 text-xs text-paper/60">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--panel-accent)]" aria-hidden="true" />
+                  <span
+                    className="h-1.5 w-1.5 rounded-full bg-[var(--panel-accent)]"
+                    aria-hidden="true"
+                  />
                   Aberto a oportunidades presenciais ou remotas
                 </p>
               </div>

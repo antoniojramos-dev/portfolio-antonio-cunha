@@ -6,11 +6,11 @@ O visual segue a direção "Caderno Técnico": papel off-white, tipografia edito
 
 ## Seções
 
-Hero com apresentação e disponibilidade para estágio, Sobre, Competências (com níveis), Certificações, Formação, Projetos com filtros por categoria e Contato.
+Hero com apresentação e disponibilidade para estágio, Sobre, Competências (com níveis), Certificações, Formação e Contato.
 
 ## Tecnologias
 
-React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, Wouter e Lucide Icons. Tipografia com Instrument Serif (títulos), Inter (texto) e JetBrains Mono (rótulos).
+React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion e Lucide Icons. Tipografia com Instrument Serif (títulos), Inter (texto) e JetBrains Mono (rótulos).
 
 ## Como rodar
 
@@ -23,11 +23,11 @@ pnpm check          # verificação de tipos
 
 ## Como editar o conteúdo
 
-Todo o texto do site está em [`client/src/data/content.ts`](client/src/data/content.ts): nome, bio, competências, certificações, formação, projetos e links de contato.
+Todo o texto do site está em [`client/src/data/content.ts`](client/src/data/content.ts): nome, bio, competências, certificações, formação e links de contato.
 
-- **Projetos:** os quatro cards atuais são exemplos editáveis. Preencha `repoUrl` e/ou `demoUrl` em cada projeto; quando ausentes, o card exibe a etiqueta "Estudo de caso".
 - **GitHub:** ajuste `profile.github` com o endereço do seu perfil.
 - **Imagem de compartilhamento:** gere novamente com `python3 scripts/make-og-image.py` (requer Pillow e as fontes indicadas no script).
+- **Nova seção:** crie o componente em `client/src/components`, inclua-o em `client/src/pages/Home.tsx` e registre o item em `navigation` (mesmo `id` da âncora).
 
 ## Estrutura
 

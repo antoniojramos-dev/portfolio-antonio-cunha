@@ -26,19 +26,6 @@ export interface Certification {
   area: string;
 }
 
-export interface Project {
-  slug: string;
-  title: string;
-  subtitle: string;
-  category: "UI/UX" | "Front-end" | "Estudos";
-  year: string;
-  description: string;
-  stack: string[];
-  repoUrl?: string;
-  demoUrl?: string;
-  cover: "cofre" | "rotina" | "aurora" | "acessibilidade";
-}
-
 export const profile = {
   name: "Antônio José Ramos Cunha",
   firstName: "Antônio",
@@ -46,9 +33,11 @@ export const profile = {
   role: "Estudante de Engenharia da Computação",
   focus: "UI/UX & Front-end",
   location: "São Luís – Maranhão, Brasil",
-  availability: "Disponível para estágio em front-end, UI/UX ou áreas correlatas",
+  availability:
+    "Disponível para estágio em front-end, UI/UX ou áreas correlatas",
   email: "antoniojose040408@gmail.com",
-  linkedin: "https://www.linkedin.com/in/ant%C3%B4nio-jos%C3%A9-ramos-cunha-748ab63a8",
+  linkedin:
+    "https://www.linkedin.com/in/ant%C3%B4nio-jos%C3%A9-ramos-cunha-748ab63a8",
   // TODO: troque pelo link do seu perfil no GitHub.
   github: "https://github.com/",
   headline:
@@ -62,8 +51,7 @@ export const navigation = [
   { id: "competencias", label: "Competências", index: "02" },
   { id: "certificacoes", label: "Certificações", index: "03" },
   { id: "formacao", label: "Formação", index: "04" },
-  { id: "projetos", label: "Projetos", index: "05" },
-  { id: "contato", label: "Contato", index: "06" },
+  { id: "contato", label: "Contato", index: "05" },
 ] as const;
 
 export const about = {
@@ -88,8 +76,16 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "UI/UX Design", level: "Avançado", strength: 4 },
       { name: "Prototipação", level: "Avançado", strength: 4 },
-      { name: "Hierarquia visual & layout", level: "Intermediário", strength: 3 },
-      { name: "Usabilidade e acessibilidade", level: "Intermediário", strength: 3 },
+      {
+        name: "Hierarquia visual & layout",
+        level: "Intermediário",
+        strength: 3,
+      },
+      {
+        name: "Usabilidade e acessibilidade",
+        level: "Intermediário",
+        strength: 3,
+      },
       { name: "Figma", level: "Intermediário", strength: 3 },
     ],
   },
@@ -147,54 +143,5 @@ export const education = [
       "Boas práticas de desenvolvimento",
       "Projetos práticos paralelos à graduação",
     ],
-  },
-];
-
-export const projectCategories = ["Todos", "UI/UX", "Front-end", "Estudos"] as const;
-
-export const projects: Project[] = [
-  {
-    slug: "cofre",
-    title: "Cofre",
-    subtitle: "Painel financeiro pessoal",
-    category: "UI/UX",
-    year: "2026",
-    description:
-      "Estudo de interface para organizar gastos por categoria, com foco em hierarquia visual, estados vazios e leitura rápida de saldo no celular.",
-    stack: ["Figma", "Prototipação", "Design System"],
-    cover: "cofre",
-  },
-  {
-    slug: "rotina",
-    title: "Rotina",
-    subtitle: "App de criação de hábitos",
-    category: "UI/UX",
-    year: "2025",
-    description:
-      "Fluxo de três toques para criar um hábito: escolher o objetivo, definir a frequência e receber lembretes. Protótipo navegável com testes de usabilidade.",
-    stack: ["Figma", "Pesquisa com usuários", "Wireframes"],
-    cover: "rotina",
-  },
-  {
-    slug: "aurora",
-    title: "Aurora",
-    subtitle: "Landing page responsiva",
-    category: "Front-end",
-    year: "2026",
-    description:
-      "Página de lançamento construída com React e Tailwind CSS, com componentes reutilizáveis, animações sutis e layout adaptado a celular, tablet e desktop.",
-    stack: ["React", "Tailwind CSS", "Vite"],
-    cover: "aurora",
-  },
-  {
-    slug: "acessibilidade",
-    title: "Formulários acessíveis",
-    subtitle: "Estudo de caso de acessibilidade",
-    category: "Estudos",
-    year: "2025",
-    description:
-      "Análise de contraste, rótulos, foco visível e mensagens de erro em formulários de cadastro, com uma proposta de padrão acessível para o time.",
-    stack: ["HTML semântico", "ARIA", "WCAG"],
-    cover: "acessibilidade",
   },
 ];

@@ -4,8 +4,15 @@ import SectionHeading from "./SectionHeading";
 
 export default function Skills() {
   return (
-    <section id="competencias" aria-labelledby="competencias-title" className="relative">
-      <div aria-hidden="true" className="paper-grid absolute inset-0 -z-10 opacity-60" />
+    <section
+      id="competencias"
+      aria-labelledby="competencias-title"
+      className="relative"
+    >
+      <div
+        aria-hidden="true"
+        className="paper-grid absolute inset-0 -z-10 opacity-60"
+      />
       <div className="container py-20 lg:py-28">
         <Reveal>
           <SectionHeading
@@ -19,9 +26,15 @@ export default function Skills() {
 
         <div className="mt-14 grid gap-px border border-rule bg-rule md:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group, groupIndex) => (
-            <Reveal key={group.id} className="bg-paper p-6 sm:p-8" delay={groupIndex * 0.08}>
+            <Reveal
+              key={group.id}
+              className="bg-paper p-6 sm:p-8"
+              delay={groupIndex * 0.08}
+            >
               <div className="flex items-baseline justify-between gap-4">
-                <h3 className="font-display text-2xl text-ink">{group.title}</h3>
+                <h3 className="font-display text-2xl text-ink">
+                  {group.title}
+                </h3>
                 <span className="font-mono text-[10px] text-brand">
                   {String(groupIndex + 1).padStart(2, "0")}
                 </span>
@@ -32,7 +45,9 @@ export default function Skills() {
                 {group.skills.map(skill => (
                   <li key={skill.name}>
                     <div className="flex items-baseline justify-between gap-3">
-                      <span className="text-[0.95rem] text-ink">{skill.name}</span>
+                      <span className="text-[0.95rem] text-ink">
+                        {skill.name}
+                      </span>
                       <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-ink-soft">
                         {skill.level}
                       </span>
@@ -64,8 +79,9 @@ export default function Skills() {
             <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-brand">
               Legenda —{" "}
             </span>
-            Avançado: uso com autonomia em projetos próprios. Intermediário: uso com consulta e
-            prática constante. Básico: primeiros projetos e estudos em andamento.
+            Avançado: uso com autonomia em projetos próprios. Intermediário: uso
+            com consulta e prática constante. Básico: primeiros projetos e
+            estudos em andamento.
           </p>
         </Reveal>
       </div>

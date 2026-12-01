@@ -5,7 +5,11 @@ import SectionHeading from "./SectionHeading";
 
 export default function Education() {
   return (
-    <section id="formacao" aria-labelledby="formacao-title" className="container py-20 lg:py-28">
+    <section
+      id="formacao"
+      aria-labelledby="formacao-title"
+      className="container py-20 lg:py-28"
+    >
       <Reveal>
         <SectionHeading
           index="04"
@@ -51,13 +55,18 @@ export default function Education() {
                 </h3>
 
                 <div className="mt-2 flex items-center gap-2 text-ink">
-                  <GraduationCap className="h-4 w-4 text-brand" aria-hidden="true" />
+                  <GraduationCap
+                    className="h-4 w-4 text-brand"
+                    aria-hidden="true"
+                  />
                   <span className="text-[0.95rem]">
                     {entry.institution} · {entry.location}
                   </span>
                 </div>
 
-                <p className="prose-ink mt-4 max-w-2xl text-[0.95rem]">{entry.description}</p>
+                <p className="prose-ink mt-4 max-w-2xl text-[0.95rem]">
+                  {entry.description}
+                </p>
 
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {entry.highlights.map(highlight => (

@@ -37,8 +37,8 @@ export default function About() {
             ))}
           </div>
           <p className="mt-8 font-display text-2xl italic text-ink">
-            “Bons produtos digitais nascem do equilíbrio entre qualidade técnica e uma experiência
-            pensada para as pessoas.”
+            “Bons produtos digitais nascem do equilíbrio entre qualidade técnica
+            e uma experiência pensada para as pessoas.”
           </p>
         </Reveal>
 

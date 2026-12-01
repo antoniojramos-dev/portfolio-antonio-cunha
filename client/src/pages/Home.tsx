@@ -3,7 +3,6 @@ import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import Education from "@/components/Education";
 import Hero from "@/components/Hero";
-import Projects from "@/components/Projects";
 import SiteHeader from "@/components/SiteHeader";
 import Skills from "@/components/Skills";
 
@@ -25,7 +24,6 @@ export default function Home() {
         <Skills />
         <Certifications />
         <Education />
-        <Projects />
       </main>
 
       <Contact />

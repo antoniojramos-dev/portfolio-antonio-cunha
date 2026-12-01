@@ -12,7 +12,12 @@ interface RevealProps {
  * Entrada suave ao rolar a página. Quando o visitante prefere menos movimento,
  * o conteúdo aparece imediatamente, sem deslocamento.
  */
-export default function Reveal({ children, delay = 0, className, as = "div" }: RevealProps) {
+export default function Reveal({
+  children,
+  delay = 0,
+  className,
+  as = "div",
+}: RevealProps) {
   const reduceMotion = useReducedMotion();
   const MotionTag = motion[as];
 

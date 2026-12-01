@@ -5,7 +5,11 @@ import SectionHeading from "./SectionHeading";
 
 export default function Certifications() {
   return (
-    <section id="certificacoes" aria-labelledby="certificacoes-title" className="container py-20 lg:py-28">
+    <section
+      id="certificacoes"
+      aria-labelledby="certificacoes-title"
+      className="container py-20 lg:py-28"
+    >
       <Reveal>
         <SectionHeading
           index="03"
@@ -23,9 +27,14 @@ export default function Certifications() {
               <span className="font-mono text-[11px] text-brand sm:w-12">
                 C-{String(index + 1).padStart(2, "0")}
               </span>
-              <h3 className="flex-1 text-lg font-medium text-ink sm:text-xl">{certification.title}</h3>
+              <h3 className="flex-1 text-lg font-medium text-ink sm:text-xl">
+                {certification.title}
+              </h3>
               <span className="inline-flex w-fit items-center gap-2 border border-rule px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-ink-soft">
-                <BadgeCheck className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
+                <BadgeCheck
+                  className="h-3.5 w-3.5 text-brand"
+                  aria-hidden="true"
+                />
                 {certification.area}
               </span>
             </div>
