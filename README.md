@@ -1,14 +1,49 @@
-# Portfólio Antônio José Ramos Cunha
+# Portfólio — Antônio José Ramos Cunha
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+Site pessoal de **Antônio José Ramos Cunha**, estudante de Engenharia da Computação na Universidade CEUMA (São Luís, MA), com foco em **UI/UX Design** e **desenvolvimento front-end**.
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+O visual segue a direção "Caderno Técnico": papel off-white, tipografia editorial, linhas finas de grade e um vermelho de caneta como cor de destaque. O site é uma página única, com navegação por âncoras, tema claro/escuro e conteúdo em português.
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+## Seções
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+Hero com apresentação e disponibilidade para estágio, Sobre, Competências (com níveis), Certificações, Formação, Projetos com filtros por categoria e Contato.
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+## Tecnologias
+
+React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, Wouter e Lucide Icons. Tipografia com Instrument Serif (títulos), Inter (texto) e JetBrains Mono (rótulos).
+
+## Como rodar
+
+```bash
+pnpm install
+pnpm dev:static     # desenvolvimento em http://localhost:3000
+pnpm build:static   # build estático em dist/public
+pnpm check          # verificação de tipos
+```
+
+## Como editar o conteúdo
+
+Todo o texto do site está em [`client/src/data/content.ts`](client/src/data/content.ts): nome, bio, competências, certificações, formação, projetos e links de contato.
+
+- **Projetos:** os quatro cards atuais são exemplos editáveis. Preencha `repoUrl` e/ou `demoUrl` em cada projeto; quando ausentes, o card exibe a etiqueta "Estudo de caso".
+- **GitHub:** ajuste `profile.github` com o endereço do seu perfil.
+- **Imagem de compartilhamento:** gere novamente com `python3 scripts/make-og-image.py` (requer Pillow e as fontes indicadas no script).
+
+## Estrutura
+
+```
+client/
+  index.html          metadados, SEO e fontes
+  public/             favicon, imagem Open Graph e manifesto de rotas
+  src/
+    components/       seções e componentes reutilizáveis
+    data/content.ts   todo o conteúdo editável
+    pages/Home.tsx    composição da página
+    index.css         tokens de cor, tipografia e utilitários
+scripts/
+  make-og-image.py    geração da imagem de compartilhamento
+```
+
+## Publicação
+
+O build estático fica em `dist/public` e pode ser publicado em qualquer hospedagem estática, como GitHub Pages, Vercel ou Netlify.

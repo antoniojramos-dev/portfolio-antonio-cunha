@@ -1,25 +1,34 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import About from "@/components/About";
+import Certifications from "@/components/Certifications";
+import Contact from "@/components/Contact";
+import Education from "@/components/Education";
+import Hero from "@/components/Hero";
+import Projects from "@/components/Projects";
+import SiteHeader from "@/components/SiteHeader";
+import Skills from "@/components/Skills";
 
-/**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Workflow, Frontend Best Practices, Design Guide and Common Pitfalls
- */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
-
   return (
-    <div className="min-h-screen flex flex-col">
-      <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
+    <div className="min-h-screen bg-paper">
+      <a
+        href="#conteudo"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:border focus:border-ink focus:bg-paper focus:px-4 focus:py-2 focus:text-sm focus:text-ink"
+      >
+        Pular para o conteúdo
+      </a>
+
+      <SiteHeader />
+
+      <main id="conteudo">
+        <Hero />
+        <About />
+        <Skills />
+        <Certifications />
+        <Education />
+        <Projects />
       </main>
+
+      <Contact />
     </div>
   );
 }
